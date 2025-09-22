@@ -1,5 +1,5 @@
 # ReSEED
-This code was used to generate the results in ["ReSeeding Latent States for Sequential Language Understanding"](https://openreview.net/forum?id=c4bXmUijtC).
+This code was used to generate the results in ["ReSeeding Latent States for Sequential Language Understanding"](https://openreview.net/forum?id=9fd2YtkQk5).
 
 ## Installation
 Below are the instructions for installing and running the code on linux using conda.
@@ -33,10 +33,10 @@ pip install -e .
 ```
 
 ### Keys (Optional)
-Fill in necessary keys in reseed/personal_keys for desired functionality. There are three personal keys defined:
-WANDB_ENTITY: if specified and account is logged into in the cli, logs experiments to wandb
-OPENAI_API_KEY = used for experiments with openai models (i.e., when calling icl_promting with an openai model)
-ANTHROPIC_API_KEY = used for experiments with anthropic models (i.e., when calling icl_promting with an anthropic model)
+Fill in necessary keys in reseed/personal_keys for desired functionality. There are three personal keys defined:  
+WANDB_ENTITY: if specified and account is logged into in the cli, logs experiments to wandb  
+OPENAI_API_KEY = used for experiments with openai models (i.e., when calling icl_promting with an openai model)  
+ANTHROPIC_API_KEY = used for experiments with anthropic models (i.e., when calling icl_promting with an anthropic model)  
 
 ### Create Datasets
 python -m text_traj_datasets.create_datasets
@@ -47,7 +47,7 @@ python -m text_traj_datasets.create_datasets
 python -m contrastive_concepts.main
 ```
 
-For scripts to run experiments found in the paper, see `scripts/run_ablations.sh` and `scripts/run_ablations.sh`.
+For scripts to run experiments found in the paper, see `scripts/run_n_sample_sweep.sh`, `scripts/run_ablations.sh`, and `run_icl.sh`.
 
 ## Notes
 
