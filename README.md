@@ -34,12 +34,16 @@ pip install -e .
 
 ### Keys (Optional)
 Fill in necessary keys in reseed/personal_keys for desired functionality. There are three personal keys defined:  
+```
 WANDB_ENTITY: if specified and account is logged into in the cli, logs experiments to wandb  
 OPENAI_API_KEY = used for experiments with openai models (i.e., when calling icl_promting with an openai model)  
 ANTHROPIC_API_KEY = used for experiments with anthropic models (i.e., when calling icl_promting with an anthropic model)  
+```
 
 ### Create Datasets
+```bash
 python -m text_traj_datasets.create_datasets
+```
 
 ## Usage
 
